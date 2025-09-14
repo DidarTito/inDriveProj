@@ -16,6 +16,7 @@
 
 #block {
   /* background: linear-gradient(135deg, #4ade80, #22d3ee); */
-    background: linear-gradient(135deg, #ffd557, #be6bdd);
+    /* background: linear-gradient(135deg, #ffd557, #be6bdd); */
+  background: linear-gradient(135deg, #5e5e5e, #000000);
 
 }

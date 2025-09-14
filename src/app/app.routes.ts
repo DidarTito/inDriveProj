@@ -5,9 +5,9 @@ import { Result } from './pages/result/result';
 import { Final } from './pages/final/final';
 
 export const routes: Routes = [
-  // { path: '', component: Upload },
-  { path: '', redirectTo: 'upload', pathMatch: 'full' },
-  { path: 'upload', component: Upload },
+  { path: '', component: Upload },
+  // { path: '', redirectTo: 'upload', pathMatch: 'full' },
+  // { path: 'upload', component: Upload },
   { path: 'scanning', component: Scanning },
   { path: 'result', component: Result },
   { path: 'final', component: Final },
